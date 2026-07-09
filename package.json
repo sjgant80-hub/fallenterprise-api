@@ -1,49 +1,25 @@
 {
   "name": "@ai-native-solutions/fallenterprise-api",
   "version": "1.0.0",
-  "description": "HTTP API (Express) exposing FallEnterprise: tier assessment, ROI calculator, blueprint, deployment ladder. Dockerised.",
+  "description": "fallenterprise HTTP API · Express wrapper around @ai-native-solutions/fallenterprise-sdk",
   "type": "module",
-  "main": "src/server.js",
-  "bin": {
-    "fallenterprise-api": "src/server.js"
-  },
+  "main": "src/index.js",
+  "files": ["src", "README.md", "LICENSE", "Dockerfile", "docker-compose.yml"],
   "scripts": {
-    "start": "node src/server.js"
+    "start": "node src/index.js"
   },
-  "files": [
-    "src",
-    "README.md",
-    "LICENSE",
-    "Dockerfile",
-    "docker-compose.yml"
-  ],
-  "keywords": [
-    "api",
-    "http",
-    "express",
-    "docker",
-    "fallenterprise",
-    "ai",
-    "smb",
-    "sovereign",
-    "roi",
-    "assessment"
-  ],
-  "author": "AI Native Solutions",
+  "keywords": ["fallenterprise", "api", "http", "express", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sjgant80-hub/fallenterprise-api.git"
-  },
-  "homepage": "https://github.com/sjgant80-hub/fallenterprise-api",
-  "bugs": {
-    "url": "https://github.com/sjgant80-hub/fallenterprise-api/issues"
+    "url": "https://github.com/sjgant80-hub/fallenterprise-api.git"
   },
   "dependencies": {
-    "@ai-native-solutions/fallenterprise-sdk": "^1.0.0",
-    "express": "^4.21.2"
+    "express": "^4.19.0",
+    "@ai-native-solutions/fallenterprise-sdk": "^1.0.0"
   },
-  "engines": {
-    "node": ">=18"
+  "publishConfig": {
+    "access": "public"
   }
 }
