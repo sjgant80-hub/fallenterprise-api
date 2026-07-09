@@ -1,0 +1,17 @@
+version: '3.9'
+services:
+  fallenterprise-api:
+    build: .
+    image: ai-native-solutions/fallenterprise-api:1.0.0
+    container_name: fallenterprise-api
+    ports:
+      - "8787:8787"
+    environment:
+      - NODE_ENV=production
+      - PORT=8787
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8787/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
